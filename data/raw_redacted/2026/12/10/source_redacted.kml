@@ -1,0 +1,2133 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Mappa avvistamenti orsi PERSON_0017  2026</name>
+    <description>Mappa delle segnalazioni pervenute ai social e gruppi "no orsi" oltre che riferite dai media. Autore: PERSON_0018. Per segnalazioni (solo whatsapp PHONE_0025) </description>
+    <Style id="icon-1553-C2185B-normal">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1553-C2185B-highlight">
+      <IconStyle>
+        <color>ff5b18c2</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1553-C2185B">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1553-C2185B-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1553-C2185B-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1594-424242-normal">
+      <IconStyle>
+        <color>ff424242</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1594-424242-highlight">
+      <IconStyle>
+        <color>ff424242</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1594-424242">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1594-424242-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1594-424242-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1603-817717-normal">
+      <IconStyle>
+        <color>ff177781</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1603-817717-highlight">
+      <IconStyle>
+        <color>ff177781</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1603-817717">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1603-817717-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1603-817717-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1714-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1714-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1714-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1714-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1714-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1727-006064-normal">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1727-006064-highlight">
+      <IconStyle>
+        <color>ff646000</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1727-006064">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1727-006064-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1727-006064-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1727-097138-normal">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1727-097138-highlight">
+      <IconStyle>
+        <color>ff387109</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1727-097138">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1727-097138-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1727-097138-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1727-1A237E-normal">
+      <IconStyle>
+        <color>ff7e231a</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1727-1A237E-highlight">
+      <IconStyle>
+        <color>ff7e231a</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1727-1A237E">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1727-1A237E-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1727-1A237E-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1727-E65100-normal">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1727-E65100-highlight">
+      <IconStyle>
+        <color>ff0051e6</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1727-E65100">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1727-E65100-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1727-E65100-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1748-9C27B0-normal">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1748-9C27B0-highlight">
+      <IconStyle>
+        <color>ffb0279c</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1748-9C27B0">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1748-9C27B0-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1748-9C27B0-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1759-795548-normal">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1759-795548-highlight">
+      <IconStyle>
+        <color>ff485579</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1759-795548">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1759-795548-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1759-795548-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Style id="icon-1899-DB4436-normal">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels" />
+      </IconStyle>
+      <LabelStyle>
+        <scale>0</scale>
+      </LabelStyle>
+    </Style>
+    <Style id="icon-1899-DB4436-highlight">
+      <IconStyle>
+        <color>ff3644db</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels" />
+      </IconStyle>
+      <LabelStyle>
+        <scale>1</scale>
+      </LabelStyle>
+    </Style>
+    <StyleMap id="icon-1899-DB4436">
+      <Pair>
+        <key>normal</key>
+        <styleUrl>#icon-1899-DB4436-normal</styleUrl>
+      </Pair>
+      <Pair>
+        <key>highlight</key>
+        <styleUrl>#icon-1899-DB4436-highlight</styleUrl>
+      </Pair>
+    </StyleMap>
+    <Folder>
+      <name>Presso le case</name>
+      <Placemark>
+        <name>Strombiano  06/11/2026</name>
+        <description>06/11/2026. Strombiano fraz. di Pejo. Un orso tenta irruzione in un pollaio rompendo i vetri ma non riuscendo a introdursi</description>
+        <styleUrl>#icon-1603-817717</styleUrl>
+        <Point>
+          <coordinates>
+            10.7214596,46.3234696,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vallene</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjof1pjtOQ5hmSM8l0cewNQumSEX7HgeR1Lpqnt-2UyIUIRNYKYl54Rdz049cZdTj_jmVWrDLuFteD0ADu2P6I1AZ34UjRw08khNuqPi2OKCL5k_JhhH9Qc9MUTzuo_zMqXNjDmRdxNnU15PD0DLanColvnPc4fH7YbY9hMi0XLZ4jIwkmlRxHkCRK7-OWLkPf8S6hThjO07nOHaKCKMjLkvkQA1plKJgbjlHKxVVs8hmPwLQucicQddpw?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;1/06/2026 - Vallene di Terlago (Vallelaghi),  giugno: un orso è fotografato mentre cammina a fianco di un’abitazione prossima al bosco</description>
+        <styleUrl>#icon-1603-817717</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjof1pjtOQ5hmSM8l0cewNQumSEX7HgeR1Lpqnt-2UyIUIRNYKYl54Rdz049cZdTj_jmVWrDLuFteD0ADu2P6I1AZ34UjRw08khNuqPi2OKCL5k_JhhH9Qc9MUTzuo_zMqXNjDmRdxNnU15PD0DLanColvnPc4fH7YbY9hMi0XLZ4jIwkmlRxHkCRK7-OWLkPf8S6hThjO07nOHaKCKMjLkvkQA1plKJgbjlHKxVVs8hmPwLQucicQddpw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0475222,46.1087088,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cadine</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjKQjBQyurUsH7SLmPqQ5FC0QcU2_m0wWmR2pGr_j9DLxFlo9RhdX-36BprePFPwcQPjbhjTw86Dp3-FhNuUt0lSXtN98_h1t1stuA_OKjSI1MD0lh1gyMtMotrsUo_XQrhcUBVNonRG1bA2ryG1j0eO2i4VxcVjyi55IKfL2539x_03YWIIKWjdh1uHLt1rTMQR6CR8J7izwBWCVsejlJLbWOhkLpOfB9Bx5Irz9K0thVC164NrKNIijU?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;27/05/2026 - Una donna, PERSON_0001, ai bordi del paese riprende un orso nell'orto sottostante casa sua. La forestale, solo dopo che il video è finito sui social e dai social è rimbalzato sui quotidiani trentini comunica ufficialmente (ma erano passate due settimane) che l'orso era apparso nello stesso posto anche il 30/05/2026. Ma se è problematico cosa hanno fatto?</description>
+        <styleUrl>#icon-1603-817717</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjKQjBQyurUsH7SLmPqQ5FC0QcU2_m0wWmR2pGr_j9DLxFlo9RhdX-36BprePFPwcQPjbhjTw86Dp3-FhNuUt0lSXtN98_h1t1stuA_OKjSI1MD0lh1gyMtMotrsUo_XQrhcUBVNonRG1bA2ryG1j0eO2i4VxcVjyi55IKfL2539x_03YWIIKWjdh1uHLt1rTMQR6CR8J7izwBWCVsejlJLbWOhkLpOfB9Bx5Irz9K0thVC164NrKNIijU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0661725,46.0864405,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Barnèl</name>
+        <description>maggio 2026. Comune di Cimbergo. Un orso penetra in un pollaio ma si accontenta di portare via un secchio di mangime</description>
+        <styleUrl>#icon-1603-817717</styleUrl>
+        <Point>
+          <coordinates>
+            10.3779452,46.0254864,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Oga  07/06/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg6-7OzvQyDBzyXOBVWdUJixuGnvFNhbY2uypG5cHDjQpTMGRpxMPFNb9ox3odCe8-ksQDLl7fgpXahKrz-KrGSjJDv-y14S6QUS4M_4Xin_l6KxR_-w3A9VZdyn6gXmQm8wB0wOmEhSCxCgjz5o1PqkFTWAN4vdCbzGBEC-hBiwg8Vc032Ckr6GpObjGL9ybmHAIJYNdahkGhi7snC7ED3akAkKimKPHe1gGEXAcFlnKqX_3J2I3LAYzs?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;07/06/2026 notte. Un orso ha attraversato tutto il centro del paese di Oga, frazione di Valdisotto (So) https://www.facebook.com/watch/?v=PHONE_0001583</description>
+        <styleUrl>#icon-1603-817717</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg6-7OzvQyDBzyXOBVWdUJixuGnvFNhbY2uypG5cHDjQpTMGRpxMPFNb9ox3odCe8-ksQDLl7fgpXahKrz-KrGSjJDv-y14S6QUS4M_4Xin_l6KxR_-w3A9VZdyn6gXmQm8wB0wOmEhSCxCgjz5o1PqkFTWAN4vdCbzGBEC-hBiwg8Vc032Ckr6GpObjGL9ybmHAIJYNdahkGhi7snC7ED3akAkKimKPHe1gGEXAcFlnKqX_3J2I3LAYzs?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.3464967,46.4625977,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Incontri ravvicinati e falsi attacchi</name>
+      <Placemark>
+        <name>Prapolo 02/11/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggAsWWNawSN4x1RY4lcv2Ogvx9-JqBhSpNF8P2V6WWHBKV4QdOFDyuzbOxkWtUFKjVM2faaQcTZBdAJGp8kBkpfCrxQdxjm_4LFhFHRhOH80Z6xHZmWIjCAeQoPbsBMcPqHqmo7H4qNbGrHqRxNJN1WXzX4mRzHynWAn9DI1tbcgnUHhLdVNOBzamuIExVvI8S_ZyPxtoHdNQnlzNJKST-1G5LoJlGpp1VeClA-cOo5NkNzKqi6K4m5Po?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Prapolo (loc. di Molveno) 17:40. Due giovani cacciatori bloccati per un'ora sotto le altane con un orso che rugliava al di sotto. Sono stati liberati dai VVFF che hanno suonato i clacson dei mezzi</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZggAsWWNawSN4x1RY4lcv2Ogvx9-JqBhSpNF8P2V6WWHBKV4QdOFDyuzbOxkWtUFKjVM2faaQcTZBdAJGp8kBkpfCrxQdxjm_4LFhFHRhOH80Z6xHZmWIjCAeQoPbsBMcPqHqmo7H4qNbGrHqRxNJN1WXzX4mRzHynWAn9DI1tbcgnUHhLdVNOBzamuIExVvI8S_ZyPxtoHdNQnlzNJKST-1G5LoJlGpp1VeClA-cOo5NkNzKqi6K4m5Po?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.9822069,46.1423469,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Camponzin</name>
+        <description>09/07/2026. Sopramonte di Trento. Alle 11.00  un ragazzino di 14 anni che si allenava correndo ha avuto un incontro ravvicinato con un orso. Il ragazzo, che proveniva da Sopramonte lungo la strada provinciale 85, si imbatteva nel plantigrado poco dopo aver imboccato la strada forestale per il Maso Camponzin (Fattoria didattica con campi estivi per bambini). L'orso, nell'attraversare la strada ha scorto il ragazzo e si è fermato. Dopo averlo fissato ha proseguito. Il ragazzo è rimasto scosso e ha chiamato la madre che è arrivata sul posto. </description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            11.0811956,46.0712809,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cogolo metà settembre</name>
+        <description>Metà settembre. A Cogolo a mezzo km dal centro, sulla ciclabile, un bambino vede un orso sulla ciclabile a breve distanza. Il bambino era davanti, dietro la madre e la sorella.</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            10.6945818,46.3468712,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Predonico</name>
+        <description>17/07/2026. Padre e figlio notano a breve distanza un cucciolo sul sentiero. Temendo la presenza dell'orsa chiamano i soccorsi.</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            11.2235303,46.446269,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Arca di Fraporte </name>
+        <description>Stenico (26/06/2026). Un escursionista attaccato su un sentiero da un'orsa con i cuccioli. La carica si è arrestata a poca distanza dall'uomo che è rientrato autonomamente</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            10.848516,46.0722796,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fontana Filia</name>
+        <description>17/05/2026 - Un'impiegata della PAT di 30 anni che correva tra Cadine e Terlago su un sentiero chiama i soccorsi in stato di grande agitazione in zona Fontana Filia. Il comandante dei vigili del fuoco, arrivato sul posto, successivamente intervistato riferisce che la donna soccorsa era molto scossa essendo stata seguita da un orso. La trentenne, che non rivela il nome, poi riferisce di essere stata calma, di essersi allontanata come da protocolli e di non essere stata seguita. La PAT ufficializza la versione "tranquillizzante". Caso eloquente. </description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            11.063631,46.098884,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>San Lorenzo Dorsino</name>
+        <description>21/06/2026 - "Falso attacco" finito a un metro di distanza da due malcapitati escursionisti locali che percorrevano la forestale del Bael tra Ranzo e Nembia (a circa 3 km da Ranzo). La PAT ha cercato di sminuire la portata dell'accaduto parlando id un "avvertimento" da parte di un'orsa con tre cuccioli</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            10.934807,46.074808,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cusiano</name>
+        <description>27/08/2026. Un ex forestale è stato oggetto di un falso attacco presso Cusiano. Stava scendendo da un sentiero. Si è visto l'orso a pochi metri. L'orso si è allontanato ma poi ha assunto fare minaccioso e ha caricato senza arrivare a contatto ma arrestandosi a qualche metro nel mentre l'uomo si ritirava lentamente. Enorme spavento.</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            10.743374,46.3164066,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0002 2</name>
+        <description>PHONE_0002:30 PERSON_0002 loc. Norge ragazza con il cane vede un orso a breve distanza, si mette a gridare e chiama il 112</description>
+        <styleUrl>#icon-1759-795548</styleUrl>
+        <Point>
+          <coordinates>
+            11.0683927,46.0454646,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Incidenti stradali</name>
+      <Placemark>
+        <name>Pellizzano 21/09/2026</name>
+        <description>Orso urta un auto e si dilegua nel bosco tra Pellizzano e Mezzana</description>
+        <styleUrl>#icon-1748-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            10.7701675,46.3127222,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vecchio Mulino</name>
+        <description>31/07/2026. Nella mattinata a Vezzano (Vallelaghi) sulla SS 45 , all'altezza del Vecchio Mulino, un orso ha urtato un auto in transito. E' però fuggito verso la vegetazione</description>
+        <styleUrl>#icon-1748-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            11.0195311,46.0764608,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VERMIGLIO</name>
+        <description>26/05/2026 - Scontro con un orso con gravi danni alla vettura. Mattina.</description>
+        <styleUrl>#icon-1748-9C27B0</styleUrl>
+        <Point>
+          <coordinates>
+            10.71553,46.303621,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Predazioni</name>
+      <Placemark>
+        <name>Malga Flavona</name>
+        <description>27/07/2026. Comune di Ville d'Anaunia. Carcassa di un cavallo semiconsumata avvistata da escursionisti.</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.9302963,46.2261203,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sporminore</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjAoE_XoE9J7G13J4ZGYP5-X-rdxJp_vPd9dxdHDzrl0yNh-4XX_a1OLXB_-sL2gGDeKewH59KZgwVU7FowC9tbUsLkpXLkWmgWZAND9bpyyeTJC0aKmJpF6Y2uOI2kSAYMn80bkGB1JOZeLzY52WlR2wbx1DYR8CB0N_DXA7bh-B9oULKiuyk78KzL5gQgOnSC4YSnEb-YtPFOjSoCsvzkgnA2Vmdkm-JEclo3Y9NOvFpEIXznaBPgQGE?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;31/07/2026. A Sporminore una capra uccisa dall'orso nonostante recinzioni a cani da protezione</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjAoE_XoE9J7G13J4ZGYP5-X-rdxJp_vPd9dxdHDzrl0yNh-4XX_a1OLXB_-sL2gGDeKewH59KZgwVU7FowC9tbUsLkpXLkWmgWZAND9bpyyeTJC0aKmJpF6Y2uOI2kSAYMn80bkGB1JOZeLzY52WlR2wbx1DYR8CB0N_DXA7bh-B9oULKiuyk78KzL5gQgOnSC4YSnEb-YtPFOjSoCsvzkgnA2Vmdkm-JEclo3Y9NOvFpEIXznaBPgQGE?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0280627,46.2279821,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Cengledino</name>
+        <description>18/07/2026. Predazione di una vacca gravida sopra Malga Cengledino (molto frequentata dai turisti). </description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.6756878,46.0461084,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Guì</name>
+        <description>16/07/2026. A Malga Guì, in val Concei (comune di Ledro) una vacca gravida è stata predata dall'orso. La carcssa recuperata con un elicottero. Un altro capo risulta disperso</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.7415001,45.9605398,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Zoccol</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjnwObnAhX6AQoi9P4VRoAp7ozNuywHzCBFXw80Tk3_3PZELhDboKh6XYtdKfVm9JAWG3DHglhfXm0Qr99_ZFPzqoWuvt3T8n-Sb5FzNXmyO7xEmKcT3IcXfCEjk5ojJculflMkdvCDzUcE01DaWGSiFdodIyjPeuTO1B-xSYUDGsfsBn0k9qbj5IF3EiJ9wbYiDLkW_Jmrip5YpisDisbQUe0pODJ4X4AjfrEHHYJVSynhSLXqjJHB0bc?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;27/07/2026. Alla Malga Zoccol in comune di Rabbi due asini gravemente feriti nella notte hanno dovuto essere successivamente soppressi</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjnwObnAhX6AQoi9P4VRoAp7ozNuywHzCBFXw80Tk3_3PZELhDboKh6XYtdKfVm9JAWG3DHglhfXm0Qr99_ZFPzqoWuvt3T8n-Sb5FzNXmyO7xEmKcT3IcXfCEjk5ojJculflMkdvCDzUcE01DaWGSiFdodIyjPeuTO1B-xSYUDGsfsBn0k9qbj5IF3EiJ9wbYiDLkW_Jmrip5YpisDisbQUe0pODJ4X4AjfrEHHYJVSynhSLXqjJHB0bc?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.8666646,46.4032129,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Val Comasine</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5BJtc2KyAp_LmS0yAF481MUtWXIyGX7fzsnwZ-hx0j3n4Ogu5UQo-jJW-ZFs6RRWmgFeOyZp81oqpT_o5M0PJVE1AWzPALBntJQhDXmamZ97BxG-QkYNqYapYmlJDu-jsQAHTT-ClEUUcTxzONL6rmjtFm3plJ4BxIQgWM7aDETG4J-dI18W13JgRM3B4DjR4WOlUKSREbw6eNblqWRF76fZ6ykvkMXCS44_YqS9N-nz1HxmZekIB54c?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;07/07/2026- Predazione di cinque bovini. A seguito di questo grave episodio la forestale ha piazzato una trappola a tubo per radiocollarare il l'orso che aveva precedentemente attaccato alla Malga Saviana di Vermiglio</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj5BJtc2KyAp_LmS0yAF481MUtWXIyGX7fzsnwZ-hx0j3n4Ogu5UQo-jJW-ZFs6RRWmgFeOyZp81oqpT_o5M0PJVE1AWzPALBntJQhDXmamZ97BxG-QkYNqYapYmlJDu-jsQAHTT-ClEUUcTxzONL6rmjtFm3plJ4BxIQgWM7aDETG4J-dI18W13JgRM3B4DjR4WOlUKSREbw6eNblqWRF76fZ6ykvkMXCS44_YqS9N-nz1HxmZekIB54c?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.6672115,46.3353309,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Val Saviana</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZizs1slL-vM3B-EBq9qf8rDg3DlhDOARFA4v8_a5QveLeeRgzgMqzSy80z7yhb6AAR_eRVK7X5g9JR2Lj9kfjyCQ2VduueWiq-q8Byb_DCdIQs-FxgBsKRyffXX9LHbBxiuZ1_SJ-pfBNEv6Vmrtrox7dnt0WXeAPn22NPojt0ZjOkIjqCHn_PfKBbsv7VTlvACUYGLhCmflr2YiVHGyZCWubEJrBfWCYHinCIOY7YQyM-qIQHMQHC4D-Q?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Azienda di bovini da latte Sablum sui pascoli della Val Saviana. Tre vitelle predate da orso nella notte del 26/06/2o26</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZizs1slL-vM3B-EBq9qf8rDg3DlhDOARFA4v8_a5QveLeeRgzgMqzSy80z7yhb6AAR_eRVK7X5g9JR2Lj9kfjyCQ2VduueWiq-q8Byb_DCdIQs-FxgBsKRyffXX9LHbBxiuZ1_SJ-pfBNEv6Vmrtrox7dnt0WXeAPn22NPojt0ZjOkIjqCHn_PfKBbsv7VTlvACUYGLhCmflr2YiVHGyZCWubEJrBfWCYHinCIOY7YQyM-qIQHMQHC4D-Q?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.6668231,46.3081291,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Valpiana</name>
+        <description>01/07/2026 - Comune di Ossana. Predazione su bovini. </description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.7428253,46.2897275,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Bolentina</name>
+        <description>24/07/2026. Malga Bolentina, comune di Malè. Attaccate 4 bovine.</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.8708619,46.354783,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Castello dell'Acqua 20/09/2026</name>
+        <description>20/09/2026. Predazione di una pecora presso l'abitato (nel prato sotto il comune)</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.0131456,46.1466155,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Brandalors</name>
+        <description>02/08/2026. Malga Brandalors in comune di Giustino. Una vitella sbranata dall'orso</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.8056657,46.1583974,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0003</name>
+        <description>15/04/2025. In comune di Cedegolo, in località montana PERSON_0003 predate tre pecore. Fototrappolato un orso nella stessa zona.</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.3714229,46.0584547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Via Coste di là 31/05/2026</name>
+        <description>31/05/2026 notte - predate due capre s scavalcata una recinzione in via Coste di là. Comune di Enego</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            11.7121299,45.9253193,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fraviano</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjfkptoMs9sXwVc-BpsVY5g4W0URgj4-1jaVGCRTlZr8nZjMOvH2h8qV_WMzkjNWacjTCMEBQzLmpX17in_aIpCNYzbmXp28xzwNjlbrrsWeLv7jCk5YnTnHWb-et0l__aDT1H3JHhcEDJpanADxWsu-nt_5JBoChI-HkFKVpSm87JPkouoyV4c5praMsmoG9DXTuaWPigw2rFqN_wISX1yPdLrIC-KuPMArZVpK9ocvZ3vrWBC_pr7Stg?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;07/09/2026, Vermiglio fraz. Fraviano, ore 23.30 circa, il silenzio e la tranquillità di una notte di fine estate è interrotto dal suono concitato di campanacci e dal muggito delle bovine che si trovano nel recinto che finisce contro le case. I bambini che stavano giocando in strada scappano a casa, chi finito di lavorare nel bar gestito dalla famiglia si sta fumando una sigaretta fuori casa prima di andare a letto entra in casa spaventato mandando un messaggio vocale con i suoni in sottofondo dicendo arrivano in giardino.&lt;br&gt;Nessuno però avrebbe immaginato cosa realmente stava accadendo, l' orso entrato nel recinto ha sbranato una vitella e rincorso una manza fino a pochi metri dalle case facendole travolgere una staccionata in legno e cadere da un muro di quasi due metri per poi rotolare per una cinquantina di metri e quindi morire. Nella foto l'animale morto è in basso.</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjfkptoMs9sXwVc-BpsVY5g4W0URgj4-1jaVGCRTlZr8nZjMOvH2h8qV_WMzkjNWacjTCMEBQzLmpX17in_aIpCNYzbmXp28xzwNjlbrrsWeLv7jCk5YnTnHWb-et0l__aDT1H3JHhcEDJpanADxWsu-nt_5JBoChI-HkFKVpSm87JPkouoyV4c5praMsmoG9DXTuaWPigw2rFqN_wISX1yPdLrIC-KuPMArZVpK9ocvZ3vrWBC_pr7Stg?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.6949538,46.3000564,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>San Sebastiano 01/11/2026</name>
+        <description>01/11/2026 orso avvistato in prossimità dell'abitato a San Sebastiano, frazione orobica del comune di Teglio. Ore diurne. Predata una pecora di giorno.</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.0422699,46.148073,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bruffione</name>
+        <description>luglio 2026. Un totale di sei asini sono stati predati dall'orso nella zona in diversi episodi</description>
+        <styleUrl>#icon-1553-C2185B</styleUrl>
+        <Point>
+          <coordinates>
+            10.4876792,45.9141966,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Avvistamento a distanza</name>
+      <Placemark>
+        <name>Dosso 15/11/2026</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=jzAJXhcCglU"&gt;&lt;img src="https://img.youtube.com/vi/jzAJXhcCglU/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/jzAJXhcCglU"&gt;https://www.youtube.com/embed/jzAJXhcCglU&lt;/a&gt;&lt;br&gt;&lt;br&gt;15/11/26 sera. Orso avvistato sulla sp 59 in loc. Dosso nel comune di Azzone (Val di SCalve)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/jzAJXhcCglU</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.1124077,45.9518363,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vason 09/11/2026</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=n2z4m-arhuE"&gt;&lt;img src="https://img.youtube.com/vi/n2z4m-arhuE/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/n2z4m-arhuE"&gt;https://www.youtube.com/embed/n2z4m-arhuE&lt;/a&gt;&lt;br&gt;&lt;br&gt;09/11/2026 tardo pomeriggio ancora chiaro. Un orso camminava tranquillamente sulla provinciale avvicinandosi alle case e proseguendo poi per 2 km in direzione delle Viote. Video.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/n2z4m-arhuE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0547255,46.0383623,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Enego 28/10/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj0KRdhrSJj0IomDUVPa265Mshb7eoYkk91Ksxvi8fdNiRfTkXazr0VeeoKQ8d_bM2opZ-yX9FL9_oYM3Xgrjeo55WMw6gW-LoOn_L-bfzs0bG9WqeczzFUqHe8tO59Z2riRqNUudrKwLG5rkMMhyZVIlzQi5K5iKBDGnBTbbPPLR9hNlZcm_O6KBDlgeU-u1iyZSygjFLlg0qTrpUvRBK_8k0CfxbFyAfE9FREMeZ6NDNtUcRZZNWpgjc?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Giovane orso filmato mentre attraversa la strada di notte</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj0KRdhrSJj0IomDUVPa265Mshb7eoYkk91Ksxvi8fdNiRfTkXazr0VeeoKQ8d_bM2opZ-yX9FL9_oYM3Xgrjeo55WMw6gW-LoOn_L-bfzs0bG9WqeczzFUqHe8tO59Z2riRqNUudrKwLG5rkMMhyZVIlzQi5K5iKBDGnBTbbPPLR9hNlZcm_O6KBDlgeU-u1iyZSygjFLlg0qTrpUvRBK_8k0CfxbFyAfE9FREMeZ6NDNtUcRZZNWpgjc?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.6586933,45.9178964,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Campanella 04/08/2026</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=oulTTQxScOs"&gt;&lt;img src="https://img.youtube.com/vi/oulTTQxScOs/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/oulTTQxScOs"&gt;https://www.youtube.com/embed/oulTTQxScOs&lt;/a&gt;&lt;br&gt;&lt;br&gt;Campanella di Gallio (VI) tarda sera. Orso avvistato sulla provinciale 76</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/oulTTQxScOs</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.5876676,45.8945143,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Dro 24/10/2026</name>
+        <description>24/10/2026  12:30 Orso avvistato durante la raccolta delle olive con i teli a terra</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.8980054,45.9554891,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Polin di Tione 12/10/2026?</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=c4NszT04EH0"&gt;&lt;img src="https://img.youtube.com/vi/c4NszT04EH0/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/c4NszT04EH0"&gt;https://www.youtube.com/embed/c4NszT04EH0&lt;/a&gt;&lt;br&gt;&lt;br&gt;12/10/2026? ora serale, orso avvistato sulla strada statale 237 in loc. Polin di Tione di Trento</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/c4NszT04EH0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.721456,46.0268101,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>B.ta della PERSON_0004 08/10/2026</name>
+        <description>08/10/2026 di giorno orso avvistato presso la Baita della Rocca, comune di Fai della Paganella</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0519763,46.1662069,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ossana 02/10/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiNcpKSMVfhV9qyOBSkyf3YfsaLb8XIzzXavEBbHrwUs2tcEOMypWaXr_YLS7I9qLQx6jjCQ_kMv28hBghzkxnSgwS6Ho9nPSqa0mT_h5Z8NGrb2Qv8SajfXH5Ojr8tVRtZ12Rxgw3suCE_6GObt-ILWaOsCLgTJAi5-Fxh3IgdtXoMA-0mlKEl5dSeHSTdno-Q1egEI038dPJnBhWWNS69wilipZqBJZwnsxzNmGS3t6tc5h4b49whqFE?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;02/10/2026 - 23:00 - Orso avvistato ai margine del paese presso il castello e il municipio</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiNcpKSMVfhV9qyOBSkyf3YfsaLb8XIzzXavEBbHrwUs2tcEOMypWaXr_YLS7I9qLQx6jjCQ_kMv28hBghzkxnSgwS6Ho9nPSqa0mT_h5Z8NGrb2Qv8SajfXH5Ojr8tVRtZ12Rxgw3suCE_6GObt-ILWaOsCLgTJAi5-Fxh3IgdtXoMA-0mlKEl5dSeHSTdno-Q1egEI038dPJnBhWWNS69wilipZqBJZwnsxzNmGS3t6tc5h4b49whqFE?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.7367399,46.3074767,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ossana 2 - 02/10/2026</name>
+        <description>02/10/2026 - 23:00 - Orso avvistato in Strada del Mulino</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.7398824,46.3055912,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Storo  09/2025</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=9gCWSY5KKWM"&gt;&lt;img src="https://img.youtube.com/vi/9gCWSY5KKWM/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/9gCWSY5KKWM"&gt;https://www.youtube.com/embed/9gCWSY5KKWM&lt;/a&gt;&lt;br&gt;&lt;br&gt;Settembre 2025 - Zona alta malghe - Filmato passaggio orso a distanza</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/9gCWSY5KKWM</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.5433842,45.8965583,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SP 235 Fai della Paganella</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=ygc2F_2IJcE"&gt;&lt;img src="https://img.youtube.com/vi/ygc2F_2IJcE/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/ygc2F_2IJcE"&gt;https://www.youtube.com/embed/ygc2F_2IJcE&lt;/a&gt;&lt;br&gt;&lt;br&gt;Fine aprile/inizio maggio 2026. Avvistamento a bordo strada sulla sp 235 </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/ygc2F_2IJcE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0823985,46.2073772,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pagliari 23/07/2026</name>
+        <description>PHONE_0003:00 Pagliari di Carona. Orso avvistato a una decina di m da alcune escursioniste (video)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            9.8062072,46.0250103,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Comasine</name>
+        <description>Estate 2026. Orso avvistato presso gli orti del paese</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.7074104,46.3284516,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lasino</name>
+        <description>PHONE_0004:00 Nella via principale</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.9839649,46.0252868,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Celledizzo</name>
+        <description>Estate 2026. Orso avvistato presso la stazione di servizio</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.7077475,46.3384575,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Viote del Monte Bondone</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=mRDeZqSsPAk"&gt;&lt;img src="https://img.youtube.com/vi/mRDeZqSsPAk/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/mRDeZqSsPAk"&gt;https://www.youtube.com/embed/mRDeZqSsPAk&lt;/a&gt;&lt;br&gt;&lt;br&gt;PHONE_0005:00. Viote del Monte Bondone. Avvistamento serale dalla strada che dalla SP 85 porta al parcheggio delle Viote. Si riconosce sullo sfondo illuminato il rifugio Viote</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/mRDeZqSsPAk</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0405822,46.0213295,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fresine</name>
+        <description>01/09/2026. Sera. Sulla SP 6 un automobilista filma un orso culla strada</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.4003571,46.0727199,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0005</name>
+        <description>09/09/2026 giorno. Fungaiolo avvista orso in prato presso parcheggio. Comune di Predaia (Sfruz)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.1338822,46.3443634,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lago Terlago</name>
+        <description>20/08/2026 Notte. Orso tenta di superare la recinzione di una proprietà. Avvisata la forestale.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0577837,46.1047656,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Santel</name>
+        <description>agosto 2026. Comune Fai della Paganella. Loc. Santellina</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0530837,46.1776243,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sonico</name>
+        <description>01/09/2026. Ore serali. Orso avvistato dalla passerella che porta a Rino</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.3576943,46.1539452,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0006</name>
+        <description>PHONE_0006:30 Avvistamento davanti al Ristorante Cacciatori</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.8517915,45.6892064,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sardagna</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhbsU8mVr_9m-CW9zJdYlxYA0xauFUcYKtTouVD2tPo7_Dq3aFqqObYu2qZf1m0g2Ny-tkW7RDaP6Cu8-wp743G6dfHPlEYb8Tp0Jax0WS7LtBWVolhNhs2glVJYC2lUUyla48aklFcqspeY9P2TJm6V_kHRKrfYaxZ7jso5SGpTRC9KuWBYCYqkndPXW2Yj8ZzusQ0wXUDp_8qh_ERCcY9hSU2j7-H10_T3cJef969LWP_kRGi_rCpXeU?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;PHONE_0007:40 Orso avvistato al limite del paese</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhbsU8mVr_9m-CW9zJdYlxYA0xauFUcYKtTouVD2tPo7_Dq3aFqqObYu2qZf1m0g2Ny-tkW7RDaP6Cu8-wp743G6dfHPlEYb8Tp0Jax0WS7LtBWVolhNhs2glVJYC2lUUyla48aklFcqspeY9P2TJm6V_kHRKrfYaxZ7jso5SGpTRC9KuWBYCYqkndPXW2Yj8ZzusQ0wXUDp_8qh_ERCcY9hSU2j7-H10_T3cJef969LWP_kRGi_rCpXeU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0965786,46.061916,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lagolo 2</name>
+        <description>PHONE_0008:00 all'ingresso del paese, sul ciglio sinistra della strada salendo</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0016,46.0339301,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Norge2</name>
+        <description>PHONE_0009:00 donna con due cani vede l'orso che si accorge di lei e si alza in piedi. Prende il cane anziano in braccio e ripara in casa (a 50 m). L'orso non l'ha seguita</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0656484,46.047181,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pista Topolino</name>
+        <description>PHONE_0010:45 Sulla pista Topolino. Avvistato da un operatore degli impianti mentre si dirigeva verso alcuni colleghi. La forestale subito interpellata ha dato indicazione di rifugiarsi nei mezzi.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0695646,46.0438867,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lagolo</name>
+        <description>PHONE_0011, cucciolone</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.9961411,46.0302938,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaneze 3</name>
+        <description>13/08/2026. Un grosso orso avvistato tra fine pista tre-tre e Hotel Europa alle 18:30</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0712447,46.0511029,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0002</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=7DHQY42YsRU"&gt;&lt;img src="https://img.youtube.com/vi/7DHQY42YsRU/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/7DHQY42YsRU"&gt;https://www.youtube.com/embed/7DHQY42YsRU&lt;/a&gt;&lt;br&gt;&lt;br&gt;PHONE_0012:20, pista cordela /snow park del Monte Bondone (loc. Norge)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/7DHQY42YsRU</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0674449,46.04624,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tre-Tre</name>
+        <description>12/08/2026 ore 15:30 A monte arrivo seggiovia Tre-Tre.  </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0692168,46.0399632,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lavaman</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=5_p00tIin3s"&gt;&lt;img src="https://img.youtube.com/vi/5_p00tIin3s/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/5_p00tIin3s"&gt;https://www.youtube.com/embed/5_p00tIin3s&lt;/a&gt;&lt;br&gt;&lt;br&gt;12/08/2026, 16:00, orso attraversa di corsa la pista Lavaman</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/5_p00tIin3s</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0682192,46.0410598,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Montesel</name>
+        <description>09/08/2026. 06:30 Orso avvistato all'arrivo della seggiovia  Montesel</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0659031,46.0387174,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Kraun</name>
+        <description>05/08/2026. Mezzocorona. Avvistato orso su sentiero per Malga Kraun</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.1388763,46.2457224,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lavaman3</name>
+        <description>12/08/2026, 20:00 pista Lavaman del Monte Bondone</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0679382,46.0414527,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Proves</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj563VR5fdULLHwu3tN6rYD4s3mXwiyeJ4KpOKqHshzuMCdSdqyeKuyHZbYodbHycsdbFYdXTS8DEmSwewCBl9YqgZRHN708HczXqoikwJ-QJBAHIfUw_ZVb4VQxtPoY2YYdOj0EKoA0ZPKYvYZ2WInmnfjNB_jHT9hkn5SOn-RBSqOzZkZCW7RK_j_MFgZ-V5U50NncdttY9E9tGQJrWB11ICTbHUiUbLYl-dW48IuDD4xGDGVZPv5_cI?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;08/04/2026. Loc. Matzlaun. Orso ripreso al mattino da operai </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj563VR5fdULLHwu3tN6rYD4s3mXwiyeJ4KpOKqHshzuMCdSdqyeKuyHZbYodbHycsdbFYdXTS8DEmSwewCBl9YqgZRHN708HczXqoikwJ-QJBAHIfUw_ZVb4VQxtPoY2YYdOj0EKoA0ZPKYvYZ2WInmnfjNB_jHT9hkn5SOn-RBSqOzZkZCW7RK_j_MFgZ-V5U50NncdttY9E9tGQJrWB11ICTbHUiUbLYl-dW48IuDD4xGDGVZPv5_cI?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0315438,46.4866673,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tret</name>
+        <description>28/07/2026. Orso avvistato da molti turisti sopra il parcheggio presso Hotel Scoiattolo</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.148847,46.4824354,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strada Brigolina</name>
+        <description>03/08/2026. Orso adulto sulla strada di Malga Brigolina, incrocio per Lavè. ore 19:00</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0476531,46.0515106,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Norge</name>
+        <description>17/07/2026. alle 7:00 un cucciolotto ha attraversato la provinciale 85 in loc. Norge (poco a monte dell'Hotel Norge). Proveniva dal bosco. Evidentemente la madre era nella vicinanze</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0647757,46.0483658,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Campo Carlo Magno</name>
+        <description>(06/07/2026) . Verso le 13, una giovane turista con seconda casa si imbatte in una femmina con tre cuccioli a poca distanza. Resta impietrita dalla paura e l'orsa se ne va.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.8428387,46.2392917,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monte di Mezzocorona</name>
+        <description>12/07/2026. Un ragazzo in MTB, che saliva da Monte di Mezzocorona alla malga Kraun si è imbattuto in un orso a circa 2 km di distanza da Monte. Spaventato tornava indietro e allertava l'albrergo Ai Spiazzi Mountain Living Lodge</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.1291613,46.2347174,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Tuenno</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=emlZoHNTucE"&gt;&lt;img src="https://img.youtube.com/vi/emlZoHNTucE/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/emlZoHNTucE"&gt;https://www.youtube.com/embed/emlZoHNTucE&lt;/a&gt;&lt;br&gt;&lt;br&gt;10/07/2026. Ai bordi di una strada forestale. Ripreso da un auto. Dal fermo immagine si nota come l'orso ha guardato in direzione dell'automobilista. Per vedere bene il video aprire YOU TUBE!</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/emlZoHNTucE</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.9833857,46.3307439,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lago di Cei?</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZihVpxzjObuWEVz7yl9Jufl_GPOus3IvczHy3z8bkGyx9tTRKuf2rTk-uaMGT3iH0vsPV2GTi2w9mIv_XcFlc68iBMdj4G5OvcZH7tbQxHhG-AQ35l5XlywZ5mZwket2bGulihzhM_5P6hhAQ_xDIsBw5ZzqH2uprINEUDReWjO5qX5HWsG8IrMQvMxD6Mz921V9W3Ba8GP83qL9Y-I-v6vBbj5kr08BN6kLzIz8Kimj8fWI6cMkEP40Cg?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;17/05/2026 - alle 17:45 un orso è stato ripreso mentre camminava su una forestale in zona Lago di Cei.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZihVpxzjObuWEVz7yl9Jufl_GPOus3IvczHy3z8bkGyx9tTRKuf2rTk-uaMGT3iH0vsPV2GTi2w9mIv_XcFlc68iBMdj4G5OvcZH7tbQxHhG-AQ35l5XlywZ5mZwket2bGulihzhM_5P6hhAQ_xDIsBw5ZzqH2uprINEUDReWjO5qX5HWsG8IrMQvMxD6Mz921V9W3Ba8GP83qL9Y-I-v6vBbj5kr08BN6kLzIz8Kimj8fWI6cMkEP40Cg?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0188368,45.9534308,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ponte di Ragoli</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQHmWqaIf25Wy7LBTQ1nIdsRm8A0QvmNubEjF6v8HKDE-7J4RTDqDqmSLVZR8wkpxKrQ5J9CTS2C28CVGRembYhY7BPIecCsRKZ69Op6JUTHZmoDLXMB9ViAjl69X7QQa7Jze-kiA6nPO5XkC-RNjdMj3x8-GbKCeSUpH8GbZZsxtL8Rs51p1BzHSdLgIqt4AG1H2haurXL65CEC-xY6cZYizBNTOnxSkSmnqC2VVTU4JxTRGc9Gf-pHY?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;14/05/2026. Avvistato a lato statale alle ore 20</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjQHmWqaIf25Wy7LBTQ1nIdsRm8A0QvmNubEjF6v8HKDE-7J4RTDqDqmSLVZR8wkpxKrQ5J9CTS2C28CVGRembYhY7BPIecCsRKZ69Op6JUTHZmoDLXMB9ViAjl69X7QQa7Jze-kiA6nPO5XkC-RNjdMj3x8-GbKCeSUpH8GbZZsxtL8Rs51p1BzHSdLgIqt4AG1H2haurXL65CEC-xY6cZYizBNTOnxSkSmnqC2VVTU4JxTRGc9Gf-pHY?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.7874337,46.0503343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Brione</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgwt34o4qEvzOH2EVZCykgSObApr_x9SS1q1gPN_qyxiXIkfTgsANrU5ABQ-jHAbvpa7oKdaA61pwSH0eXloGirZHX5SoZtbE4kPU4CQU0WiUdW5ydvjQAfLl2Qtm8jwchIVmc2b_guivPO-JjldcH0PkVG1WkFbLXqN9lUsi9XqzN4dHCJ-r0GYzMlHDWz2J_IEZAnW764_RdKXOMHPRm7KwUjvR6P4Ft-QLLJZepFK1llZ6ff_-r4a08?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Primi di luglio 2026, mattino, bordo strada</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgwt34o4qEvzOH2EVZCykgSObApr_x9SS1q1gPN_qyxiXIkfTgsANrU5ABQ-jHAbvpa7oKdaA61pwSH0eXloGirZHX5SoZtbE4kPU4CQU0WiUdW5ydvjQAfLl2Qtm8jwchIVmc2b_guivPO-JjldcH0PkVG1WkFbLXqN9lUsi9XqzN4dHCJ-r0GYzMlHDWz2J_IEZAnW764_RdKXOMHPRm7KwUjvR6P4Ft-QLLJZepFK1llZ6ff_-r4a08?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.5866603,45.8961224,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ranzo</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiUy3_MCberIlM8mKd0g2aT8EuXmZm8CipM0o4gcS0xi8mz_6tgxTCGr48v-_kJ8t4uovcJi8XawpmOQpQvWstSupBBOsrsN6ybfdRrTO0o3ACU0zmqvyzCT1Dlq6rgOM7trDm2IZhUE2UNLGROBEwwBm3V7ZRJ1XfJFUDYZ2pWOMqtH-MNv3sOe-ylYsmW_lvwDZe3t5TnxhgQuOTlq7sZdv8KIul4SXm4onD2sBeBfBKk0m8DeFLEe_s?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;29/05/2026 - un orso è stato ripreso in piemo giorno mentre correva sulla provinciale 18 dir. che sale a Ranzo da Lon.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiUy3_MCberIlM8mKd0g2aT8EuXmZm8CipM0o4gcS0xi8mz_6tgxTCGr48v-_kJ8t4uovcJi8XawpmOQpQvWstSupBBOsrsN6ybfdRrTO0o3ACU0zmqvyzCT1Dlq6rgOM7trDm2IZhUE2UNLGROBEwwBm3V7ZRJ1XfJFUDYZ2pWOMqtH-MNv3sOe-ylYsmW_lvwDZe3t5TnxhgQuOTlq7sZdv8KIul4SXm4onD2sBeBfBKk0m8DeFLEe_s?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.961789,46.0646333,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maso Ariol2</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiCCnsCYyxAXdWrPfj-aqpclv6LSVLThe7cePURRwdqvui9rYaqm1j6R65cXWspAJq_fzsayz-H8jkfeU1MYW-JNqxAArIgMhj-5XmdjHrjwv0ytb36bN7SPF6y-6XxuWpcbOnd7UIuzuWChn-b00wNnJLGWRSQ0KHXW4scVF0XiBROpLrpUQgqesswxjzZb-cAslBPlsjPg3VZ0ZTSpYYw2DUgXFiHxXtxrWJOqZ5zpRFt-vbhoNjOAJY?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;03/06/2026. Alcuni ragazzi che si recano a scuola vedono dallo scuolabus un giovane orso. Ore 06:30 del mattino. Nello stesso giorno quello o un altro orso entra nel cancello di una casa. </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiCCnsCYyxAXdWrPfj-aqpclv6LSVLThe7cePURRwdqvui9rYaqm1j6R65cXWspAJq_fzsayz-H8jkfeU1MYW-JNqxAArIgMhj-5XmdjHrjwv0ytb36bN7SPF6y-6XxuWpcbOnd7UIuzuWChn-b00wNnJLGWRSQ0KHXW4scVF0XiBROpLrpUQgqesswxjzZb-cAslBPlsjPg3VZ0ZTSpYYw2DUgXFiHxXtxrWJOqZ5zpRFt-vbhoNjOAJY?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0270305,46.1061585,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Mostizzolo</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhgzQGV4VLDLrfAc-03DNUN7cwZIRboGzWmyaZghlXI6MTRohBFIudmIfOJkqZI4yl7Pmu7v6SCFleQ4m0flm346FLaNy2jBoFDOw0rAmmiuPFMEvXWgYVpLDfup-RpJaRm10S-YQSf_Tca82H1CGHCaePWs5cvemheHc9YNVzP2Z2R-fqyE-Xm3qepiE4vVoIPDnx1NrA8OxOitryQz9xl9E6Vf6LeyQI9wV71n1B2pBM7gI9RyDAewO4?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;22/06/2026 - Orso ripreso mentre cammina sulla ciclabile della Val di Sole presso Mostizzolo</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhgzQGV4VLDLrfAc-03DNUN7cwZIRboGzWmyaZghlXI6MTRohBFIudmIfOJkqZI4yl7Pmu7v6SCFleQ4m0flm346FLaNy2jBoFDOw0rAmmiuPFMEvXWgYVpLDfup-RpJaRm10S-YQSf_Tca82H1CGHCaePWs5cvemheHc9YNVzP2Z2R-fqyE-Xm3qepiE4vVoIPDnx1NrA8OxOitryQz9xl9E6Vf6LeyQI9wV71n1B2pBM7gI9RyDAewO4?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.010906,46.392339,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Cavizzana</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgK7b4-tj2h0osoHhxq1xdspVHWeF2GrncJZv0A0zxruf5QpLTv6r7eCSMbGNOvU-LedhXjYgbNIk3Zm_MQbRK-BPdFYBu1H6tlSUeQpRRryQo-die_6UWAusot5sTiSx8KauXc0Xpyga8dp5fhHaCBGKc2z3qPRLNdqBYm7pByt-lhinsE96mgycIIwxEsFRGeEP4FuZerALWNwHMcPU_9LrmWCWErFvuG_jC8x35tsjsSoF_OCoCRxT4?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;21/05/2026 : un orso viene ripreso mentre cammina lungo una strada forestale sopra l'abitato</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgK7b4-tj2h0osoHhxq1xdspVHWeF2GrncJZv0A0zxruf5QpLTv6r7eCSMbGNOvU-LedhXjYgbNIk3Zm_MQbRK-BPdFYBu1H6tlSUeQpRRryQo-die_6UWAusot5sTiSx8KauXc0Xpyga8dp5fhHaCBGKc2z3qPRLNdqBYm7pByt-lhinsE96mgycIIwxEsFRGeEP4FuZerALWNwHMcPU_9LrmWCWErFvuG_jC8x35tsjsSoF_OCoCRxT4?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.965094,46.363345,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Borgo Valle Chiese</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhkopebwRrWl9ZRDMKn4xyAjwEe9S9RENqs_fnyL21Hoc1n3nYqR6ylQoermxuSDZ-AwhZ6B1peAa3YyeDB8OhWonYL5VPSZLg6GjPjeAB8Xrz5hY7i7cAaeZKADPxdFKVxc6vq58B_Kv0Ui8-lOjcmv9i9Z_FDaLqvP2imo8L6l-RZjnGRmmFTiow3NPK87y_pTLtVGZKKIZAszUFfM-_RkyeiOPxYz_WOlZw82WezCCXQVxgbmEJH_z8?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;31/05/2026 - Un orso è stato ripreso accanto a un rustico ai bordi di una strada asfaltata che conduce verso il Broffione. Nel video si osserva anche una casa di abitazione. Di giorno.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhkopebwRrWl9ZRDMKn4xyAjwEe9S9RENqs_fnyL21Hoc1n3nYqR6ylQoermxuSDZ-AwhZ6B1peAa3YyeDB8OhWonYL5VPSZLg6GjPjeAB8Xrz5hY7i7cAaeZKADPxdFKVxc6vq58B_Kv0Ui8-lOjcmv9i9Z_FDaLqvP2imo8L6l-RZjnGRmmFTiow3NPK87y_pTLtVGZKKIZAszUFfM-_RkyeiOPxYz_WOlZw82WezCCXQVxgbmEJH_z8?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.591817,45.934712,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lamar</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiAx5gglTHA2k_KoK1qYyAfqQbX5INmpXwFqZY_9TCJ7vCp9y5dLvt-gqIJmnO8fT0iZNf1j9bIvjgkN2E0ChZVvCfUKf15TNTmyyFtsIUIpWxOooUyfWetcyzO0SvwetPIit3-jgc1fkyR8uWjjFHoeB5cJ1GB-HsoUQBedMkKhs6uWLhdCmY7uXSeXnNrVZ41wUTFl9QJ82tQTHYQtPxPS7ol4stgq3WZywNiZtN8VGvfoSzyBvT0jR0?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;PHONE_0013 - Turisti veneti riprendono in pieno giorno un orso che nuota</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiAx5gglTHA2k_KoK1qYyAfqQbX5INmpXwFqZY_9TCJ7vCp9y5dLvt-gqIJmnO8fT0iZNf1j9bIvjgkN2E0ChZVvCfUKf15TNTmyyFtsIUIpWxOooUyfWetcyzO0SvwetPIit3-jgc1fkyR8uWjjFHoeB5cJ1GB-HsoUQBedMkKhs6uWLhdCmY7uXSeXnNrVZ41wUTFl9QJ82tQTHYQtPxPS7ol4stgq3WZywNiZtN8VGvfoSzyBvT0jR0?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.063495,46.130129,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lamar2</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiWQb7MQc_TaJCjyTpgJGEkB2KDM8S6rL6LXputQKPcNcwyAnuN_B7Ee8rEdPT3lwPQdIa7oNa_4GB6JxjtPSPAry6RxWwpnt8VOKwlsffTctre6crh1qzHfSe2K2qREFPynBZ6BDfU6Ptwo8A-qoRTjHC9u9h2x1VpGVbQ4OqKQOgyYxKQzEUHPTbKpBynfRAOLT_WCC7h8KhM_oqd3E7NASn5gKli7DDPHali2lsptVaMfmQtENR04zI?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Lago di Lamar (Terlago, Vallelaghi), 16 maggio, ore 8: un orso viene fotografato nel bosco ai bordi della strada </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiWQb7MQc_TaJCjyTpgJGEkB2KDM8S6rL6LXputQKPcNcwyAnuN_B7Ee8rEdPT3lwPQdIa7oNa_4GB6JxjtPSPAry6RxWwpnt8VOKwlsffTctre6crh1qzHfSe2K2qREFPynBZ6BDfU6Ptwo8A-qoRTjHC9u9h2x1VpGVbQ4OqKQOgyYxKQzEUHPTbKpBynfRAOLT_WCC7h8KhM_oqd3E7NASn5gKli7DDPHali2lsptVaMfmQtENR04zI?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.05876,46.123943,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Molveno</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLeDywtYqft0GLB40EbuDgAsvKI_RRcll09U1ctq9MYB-rTDYzc__ReF_sXdh5uDnJ39iVX7EjehrrmWhC27lE3GLZfTARhWHtckSIpLpNo3Mq8j57HS6Tt6uQKjhNY8WjgncbOLGyTuE1hgrO4Rxj7p-OLA0trcjEF38kYu3W1pX8PCpiwqyC6u9_Lz0ItZpf7agJKlM11izqty4d-zoNbmul16aobL3nkCgLEFrPlsVXJfRztq8_uTU?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;4/06/2026. Due orsi giovani (probabilmente in procinto di separarsi) sono stati fotografati a tarda sera ai bordi della ss 421, al km 18 (zona artigianale).  a meno di 200 m dall’Agritur Ai Castioni, a 400 m dal Bar La Perla.</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhLeDywtYqft0GLB40EbuDgAsvKI_RRcll09U1ctq9MYB-rTDYzc__ReF_sXdh5uDnJ39iVX7EjehrrmWhC27lE3GLZfTARhWHtckSIpLpNo3Mq8j57HS6Tt6uQKjhNY8WjgncbOLGyTuE1hgrO4Rxj7p-OLA0trcjEF38kYu3W1pX8PCpiwqyC6u9_Lz0ItZpf7agJKlM11izqty4d-zoNbmul16aobL3nkCgLEFrPlsVXJfRztq8_uTU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.976558,46.147976,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vaneze</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgIoiqb9IV7BVVrhxdtoleBYWMpmE_RHCJW0tUlnAOC9Cyn1Ty_YozM4a7hFGRkfPihvdbdTztsVqTfs5Y5G6byklQCGkWXPwWFTEhQMU87ubEov06XvcVt75QwNYZFawN94aOqeu3Rlkzyo8GrDwV3m15ilEoCQYaSMM4ZMU64A1Y4i7OLDwHUPrjH-vrIVfT41J2WdADZT0U1BO00Ma6CgICFLDiIj-OtWHfPVRLXGC1pnB1Ol8y7m4E?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;(06/07/2026). In via dei Daini a Vaneze, località turistica del Bondone in comune di Trento. Ore 15:00, pieno giorno. E' nell'abitato (case e alberghi sono immersi nel verde).</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgIoiqb9IV7BVVrhxdtoleBYWMpmE_RHCJW0tUlnAOC9Cyn1Ty_YozM4a7hFGRkfPihvdbdTztsVqTfs5Y5G6byklQCGkWXPwWFTEhQMU87ubEov06XvcVt75QwNYZFawN94aOqeu3Rlkzyo8GrDwV3m15ilEoCQYaSMM4ZMU64A1Y4i7OLDwHUPrjH-vrIVfT41J2WdADZT0U1BO00Ma6CgICFLDiIj-OtWHfPVRLXGC1pnB1Ol8y7m4E?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0724482,46.0534204,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Castel Belfort</name>
+        <description>02/07/2026.  Visto attraversare la strada da automobilista alle 21 circa</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0407197,46.2058892,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Maso Ariol</name>
+        <description>30/06/2026 - Orso avvistato nel campo al bivio tra Monte Terlago e Maso Ariol, ore 12:30</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0325955,46.1066377,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>SS43 km 0,2</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=W-Uqz_Xs2kw"&gt;&lt;img src="https://img.youtube.com/vi/W-Uqz_Xs2kw/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/W-Uqz_Xs2kw"&gt;https://www.youtube.com/embed/W-Uqz_Xs2kw&lt;/a&gt;&lt;br&gt;&lt;br&gt;Al km 0,2 della SS43 all'uscita della galleria ferroviaria. Avvistato un orso a monte della strada</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/W-Uqz_Xs2kw</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0131882,46.3908389,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vezzano</name>
+        <description>02/08/2026. Vezzani (Vallelaghi). Avvistato cucciolo su sentiero sotto pilone elettrodotto, quasi all'inizio di Strada forestale Spigozaia</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0093812,46.0689522,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Baita dei Manzi</name>
+        <description>05/08/2026. Mezzacorona. Avvistato orso nei pressi di Baita dei Manzi</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.1030488,46.2307706,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Lavaman1</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHv1ooLqu2ze9n_gE1Xe3LAYX9hgxTGKRHJBw67-wW4xs2LRUH7oX_sDZiLnsm0tr8O0-M9Zv9Pj7hbsZkOQrUQT6sZVKBgyM7eYmBV0CiW7N8LSpQt8P3Uri1fzexmc1w07qGXTtD_47C1rhIMi3pScrwdbNiuRDPYuDQY6nD0-H38rbEGrQfyiXAyZajT-lT59lrLOM2MkP2_ddE8k1Q7pGixPwMNVr2opoQ_oNo9eKGkh2O3VWP0dI?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;05/08/2026. Vason del Monte Bondone. Orso passeggiava sulla Pista Lavaman</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhHv1ooLqu2ze9n_gE1Xe3LAYX9hgxTGKRHJBw67-wW4xs2LRUH7oX_sDZiLnsm0tr8O0-M9Zv9Pj7hbsZkOQrUQT6sZVKBgyM7eYmBV0CiW7N8LSpQt8P3Uri1fzexmc1w07qGXTtD_47C1rhIMi3pScrwdbNiuRDPYuDQY6nD0-H38rbEGrQfyiXAyZajT-lT59lrLOM2MkP2_ddE8k1Q7pGixPwMNVr2opoQ_oNo9eKGkh2O3VWP0dI?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0680021,46.0420747,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vason</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZijkVB6h9XNpOh7sI2OGc6PRQdWEcT_muU4I3W2EJRCVYRKbmtwOfE8Qg9reqEWRcWL8fl8J_W6RMr1-x2wnaJgehNXZ2NpjpwVkx5tfH_advGQPo5riov_McReF2OxOLwAzbd8WYDnl408YdKlg_-skn3HBGfyTEKUAys7yJxCQOYKrPg-WeM6m2YhBTdi_4WDiTnY4ENXYgmlJWH1z5q6GTRpVyeWWuoO0rfpwAUbyBWsFcV2mTQ_ptQ?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;03/08/2026. Sul sentiero che da Vason scende alle Viote è stato avvistato un orso</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZijkVB6h9XNpOh7sI2OGc6PRQdWEcT_muU4I3W2EJRCVYRKbmtwOfE8Qg9reqEWRcWL8fl8J_W6RMr1-x2wnaJgehNXZ2NpjpwVkx5tfH_advGQPo5riov_McReF2OxOLwAzbd8WYDnl408YdKlg_-skn3HBGfyTEKUAys7yJxCQOYKrPg-WeM6m2YhBTdi_4WDiTnY4ENXYgmlJWH1z5q6GTRpVyeWWuoO0rfpwAUbyBWsFcV2mTQ_ptQ?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0467034,46.0371097,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Aldeno</name>
+        <description>06/08/2026. Aldeno. Salendo a Cimone sulla SP</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0767763,45.981709,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Val Brenta</name>
+        <description>20/07/2026.  Pinzolo. A una ragazza di 17 che camminava da sola nella valle un orso ha attraversato la strada</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.8434563,46.1956004,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vanese 2</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjfAy_nfctb6kSLWZjiHR9uwOOETQvjj5D-rAix2y5XAFXx0xWj71kfEhpit-J7YIN6HyYc_qCZxXcydY6wb0YDEtXTqKHxtg5NMu_e--BE7WnNPf2KZ1jOHNVvRMa6P7nxb5WYpsJVw4xDH0ODBx1CfBfBeMLoJYuE5KI9kZQFxubSLXluS31PyMGfEMcWIabU1mgB4oEcwLpoeSvuGgiug4LGvIJFC8DdogoyZSmt70fHSIiRUx2hJ6c?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;(08/08/2026). 19:00. Orso avvistato a Vaneze</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjfAy_nfctb6kSLWZjiHR9uwOOETQvjj5D-rAix2y5XAFXx0xWj71kfEhpit-J7YIN6HyYc_qCZxXcydY6wb0YDEtXTqKHxtg5NMu_e--BE7WnNPf2KZ1jOHNVvRMa6P7nxb5WYpsJVw4xDH0ODBx1CfBfBeMLoJYuE5KI9kZQFxubSLXluS31PyMGfEMcWIabU1mgB4oEcwLpoeSvuGgiug4LGvIJFC8DdogoyZSmt70fHSIiRUx2hJ6c?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.072122,46.0527897,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Strada Brigolina 2</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=0ZDYDmtdzcs"&gt;&lt;img src="https://img.youtube.com/vi/0ZDYDmtdzcs/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/0ZDYDmtdzcs"&gt;https://www.youtube.com/embed/0ZDYDmtdzcs&lt;/a&gt;&lt;br&gt;&lt;br&gt;9/8/2026, ore 11:00 Strada Malga Brigolina. Monte Bondone, Trento</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/0ZDYDmtdzcs</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.045792,46.0500851,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pra della Fava</name>
+        <description>9/8/2026, 14:00. Strada forestale nei presso del Pra della Fava (Veneze del Monte Bondone, Trento)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0721794,46.0621984,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0007</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=y_U-sS5lOXI"&gt;&lt;img src="https://img.youtube.com/vi/y_U-sS5lOXI/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/y_U-sS5lOXI"&gt;https://www.youtube.com/embed/y_U-sS5lOXI&lt;/a&gt;&lt;br&gt;&lt;br&gt;Avvistamento 10/8/2026, ore 13:30. PERSON_0008 del Monte Bondone</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/y_U-sS5lOXI</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0463077,46.0338129,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Parolet</name>
+        <description>PHONE_0014:00 orso nel bosco avvistato dal sentiero che dalla pedemontana va al Parolet</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0621946,46.019359,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Montesel 2</name>
+        <description>PHONE_0015:00? Un gruppo di ragazzi vede un orso al Montesel e i forestali li accompagnano a valle</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.066526,46.0388571,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vallene 2</name>
+        <description>PHONE_0016:30 (poi ancora in zona alle 21:15) Vallene di Terlago (comune Vallelaghi)</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.042881,46.1104239,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ponte Zanano</name>
+        <description>PHONE_0017:20  Avvistato vicino alla case </description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.1812639,45.6709444,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Caregno</name>
+        <description>PHONE_0018:00 Avvistato nei pressi dell'abitato</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.2095403,45.7248272,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Valle di Gardone</name>
+        <description>30/04/2026 Sera</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.1673852,45.6926353,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Baremone</name>
+        <description>Primi luglio 2026</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.4613662,45.7914173,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Baiti1</name>
+        <description>Agosto 2026. Comune Fai della Paganella. Loc. "Baiti"</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0452754,46.1746076,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Baiti2</name>
+        <description>agosto 2026. Comune di Fai della Paganella. Loc. "Baiti"</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            11.0459456,46.174382,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monte Terlago 2</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZicPbn2oVtBsqbOrJBTz7DAPCNenilOB3Kxsbd9oDC8PDlibACc-RxhnHtdDNF4Jf6To3GfgC8KAxpKpCFZ4Pvum4-Iro662FMAkSKSRPW5UzoyyMqpoubjp51oaXVuG16V71YRPd4pGXk1h1Dzc6Y8wFljOp0h_hhSFR6d67nktHFMKvCZRh9XplLadnRRuvhEPUyMMtXp8r5T_TKTyvktEDpA-yjh2sFF3qq0kFCdw7uy1l9Lz933blo?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Estate 2026. Monte Terlago. Orso in vigna</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZicPbn2oVtBsqbOrJBTz7DAPCNenilOB3Kxsbd9oDC8PDlibACc-RxhnHtdDNF4Jf6To3GfgC8KAxpKpCFZ4Pvum4-Iro662FMAkSKSRPW5UzoyyMqpoubjp51oaXVuG16V71YRPd4pGXk1h1Dzc6Y8wFljOp0h_hhSFR6d67nktHFMKvCZRh9XplLadnRRuvhEPUyMMtXp8r5T_TKTyvktEDpA-yjh2sFF3qq0kFCdw7uy1l9Lz933blo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0364012,46.1125599,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Monte Gazza</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=sfZLFw8Tbrk"&gt;&lt;img src="https://img.youtube.com/vi/sfZLFw8Tbrk/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/sfZLFw8Tbrk"&gt;https://www.youtube.com/embed/sfZLFw8Tbrk&lt;/a&gt;&lt;br&gt;&lt;br&gt;Monte Gazza (Paganella) Estate 2026</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/sfZLFw8Tbrk</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.014467,46.1211752,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Rivalta 12/09/2026</name>
+        <description>12/09/26 tarda sera Rivalta di PERSON_0009 (Ve). filmato da automobilista sulla sp 11</description>
+        <styleUrl>#icon-1727-E65100</styleUrl>
+        <Point>
+          <coordinates>
+            10.8927275,45.6736265,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Avvistamento orsa + cuccioli</name>
+      <Placemark>
+        <name>Vason 08/10/2026</name>
+        <description>08/10/2026 pomeriggio a Vason (Monte Bondone), orsa con un cucciolotto</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <Point>
+          <coordinates>
+            11.0586353,46.0373031,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0010 01/11/2026</name>
+        <description>01/11/2026 - di giorno - PERSON_0010, presso Dosso alto. Comune di Bagolino. Avvistata orsa con due cuccioli</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <Point>
+          <coordinates>
+            10.4250028,45.810945,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Paganella primi movembre</name>
+        <description>primi novembre. Nei boschi tra Cavedago e Fai della Paganella un fungaiolo ha avvistato un'ora con due cuccioli</description>
+        <styleUrl>#icon-1727-006064</styleUrl>
+        <Point>
+          <coordinates>
+            11.0498457,46.1853547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Colmi 01/10/2026</name>
+        <description>01/10/2026 notte - un fungaiolo di 76 anni di Candriai disorientato era stato sorpreso dal buio e ha trascorso la notte all'addiaccio prima di essere recuperato dalle squadre di soccorso. Esse avevano interrotto alle 22 del 31/9 le ricerche perché erano state avvistate due orse con i cuccioli e temevano per la propria incolumità</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <Point>
+          <coordinates>
+            11.0301262,46.0518832,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Bellaria - Villa Lagarina</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=1Uf7IOfEC7w"&gt;&lt;img src="https://img.youtube.com/vi/1Uf7IOfEC7w/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/1Uf7IOfEC7w"&gt;https://www.youtube.com/embed/1Uf7IOfEC7w&lt;/a&gt;&lt;br&gt;&lt;br&gt;PHONE_0019:00 ca Loc. Bellaria, Comune di Villa Lagarina. Ripresa  distanza orsa con tre cuccioli . A 200 m da diverse abitazioni.</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/1Uf7IOfEC7w</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.031413,45.9621218,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Val Angone</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhvM24W9ncHm-tDi7Ebekh7bPTYapbm2GSdK4Tfx0x2xW1DIogtNXtn6pateAKnfvPsfYpwi4V0CYNgDnjmLcSijdvCMVvbLDkV2tj_8YZS_GXtIvOkXxTqr2czEedFEKMvDZGPtzIkumWsJogmdJ5_Wv8KdZicYXbXdso-OlW-Q8X8QQY8GtNGF0MLzKpvREUh12VovqO_br8B0bUahaDGaSSInxuuKX_RUWh_zs9JGUt0eocw9tM_000?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;07/07/2026. Orsa con due cuccioli avvistata a distanza</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhvM24W9ncHm-tDi7Ebekh7bPTYapbm2GSdK4Tfx0x2xW1DIogtNXtn6pateAKnfvPsfYpwi4V0CYNgDnjmLcSijdvCMVvbLDkV2tj_8YZS_GXtIvOkXxTqr2czEedFEKMvDZGPtzIkumWsJogmdJ5_Wv8KdZicYXbXdso-OlW-Q8X8QQY8GtNGF0MLzKpvREUh12VovqO_br8B0bUahaDGaSSInxuuKX_RUWh_zs9JGUt0eocw9tM_000?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.851535,46.0682366,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fogolari - Terlago - Vallelaghi</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh2yVwc0CnQdgnMGOeQpE9M8KRKJxkp_r-DuEJLdnu0j8PF52XMRzU1FJcxYZSe9rg5Gjjb7NHdTtYV7WJeJw07XNtBrvN-h9qB1DO45sZTffbVYsB7GUNOQkKg3jBgrgnYI8oLgnm4ZgFjfQkue0ja7luT0mP3YfjNPB2HdIyNCAvt58dR0JWpHG5ZUoGogzMBjx0sBKxLJSsJ4S7XZtWite1MWyfcr32uWX9y_kXCwxz9yt-tepzBSAo?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;17/05/2026 - Orsa con due cuccioli fotografata in località Fogolari</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZh2yVwc0CnQdgnMGOeQpE9M8KRKJxkp_r-DuEJLdnu0j8PF52XMRzU1FJcxYZSe9rg5Gjjb7NHdTtYV7WJeJw07XNtBrvN-h9qB1DO45sZTffbVYsB7GUNOQkKg3jBgrgnYI8oLgnm4ZgFjfQkue0ja7luT0mP3YfjNPB2HdIyNCAvt58dR0JWpHG5ZUoGogzMBjx0sBKxLJSsJ4S7XZtWite1MWyfcr32uWX9y_kXCwxz9yt-tepzBSAo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.053267,46.116094,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Stabio</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhQ8gwn_hdDpPxNPDC0POWJ13Z2fSRwyZhHNEHyLBeaFSz3FdVTtfE81_MgQcTT-ERgLemz2GWWembGfajW40njY4hgj-kbpMSMWenKU7QjoB70ONrIDcKAN0yte77cZAecKaAwAbdWue2nZoRxVu-tGAquqbRKr9PhjZS4gVgxgcXYCRK0xGyYG-i0coo9mJOLTCrgIn-Vqt4OM_Yirr5eVj4mD2wLkHoat_TIiKeg1WxU3vk6CKXXCCQ?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;30/06/2026 Orsa con due cucciolo avvistata a lato strada forestale per Malga Stabio</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhQ8gwn_hdDpPxNPDC0POWJ13Z2fSRwyZhHNEHyLBeaFSz3FdVTtfE81_MgQcTT-ERgLemz2GWWembGfajW40njY4hgj-kbpMSMWenKU7QjoB70ONrIDcKAN0yte77cZAecKaAwAbdWue2nZoRxVu-tGAquqbRKr9PhjZS4gVgxgcXYCRK0xGyYG-i0coo9mJOLTCrgIn-Vqt4OM_Yirr5eVj4mD2wLkHoat_TIiKeg1WxU3vk6CKXXCCQ?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.7825771,46.0280277,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Prada</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjITcfqSkFuxyLZOAcICkBNz4km4YlQp5m8eq7ZuNV6Yvx1nkV66DguZ2K2xcHiIec4ysWQb7MMqGlyUGLnog1WNlFAq7n2aCbejXFrDlChFcMfTYXWJuhuIU6dGK_Gg43CfZWpAFlHtuXZ37lsd78oC3bh5iZvzB7o2WmEmNt9FkvguBs9F6msCTm9Hs6ys510WbzFG6e0Yi0sMm4_knk1ialRYNpR8VGG-VXzhY3KKupQPA6KFI_NYO8?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Loc. Prada di Monte Terlago (comune Vallelaghi). Orsa con tre cuccioli ripresa nel maggio 2026</description>
+        <styleUrl>#icon-1727-097138</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjITcfqSkFuxyLZOAcICkBNz4km4YlQp5m8eq7ZuNV6Yvx1nkV66DguZ2K2xcHiIec4ysWQb7MMqGlyUGLnog1WNlFAq7n2aCbejXFrDlChFcMfTYXWJuhuIU6dGK_Gg43CfZWpAFlHtuXZ37lsd78oC3bh5iZvzB7o2WmEmNt9FkvguBs9F6msCTm9Hs6ys510WbzFG6e0Yi0sMm4_knk1ialRYNpR8VGG-VXzhY3KKupQPA6KFI_NYO8?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0494817,46.121911,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Escrementi e orme</name>
+      <Placemark>
+        <name>Trivigno 08/01/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhjqYnkk91etsoi9s0V2c0xq8aLmcSCdX0BpusRAyDObP9tMPYPlFLeon9HQLR0HHhtGED4u8iaw6RH7zCu6bg-L-AEW2OggnZcRpeXdBY6jW5ItQYI4MOaeQ6VuX0nyIq5SKWeD4bzzlOpPRjDOVmEr15r_3c_JSd_AWvmYytT2wZ6UIV_Xq4nrw2oaJAZAwOG5u8BZZr__o_NjhSlofpwpPmMyvJjlGNHjMPLzJ8k41EQiywayvxCm7s?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;08/01/2016 - Rinvenuta una pista di impronte nella neve fresca</description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhjqYnkk91etsoi9s0V2c0xq8aLmcSCdX0BpusRAyDObP9tMPYPlFLeon9HQLR0HHhtGED4u8iaw6RH7zCu6bg-L-AEW2OggnZcRpeXdBY6jW5ItQYI4MOaeQ6VuX0nyIq5SKWeD4bzzlOpPRjDOVmEr15r_3c_JSd_AWvmYytT2wZ6UIV_Xq4nrw2oaJAZAwOG5u8BZZr__o_NjhSlofpwpPmMyvJjlGNHjMPLzJ8k41EQiywayvxCm7s?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.1903468,46.1912387,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Fondo 20/11/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjL79NXqYgiK2HdqjMxgvfnsliTcisqAwZuky9OSSiFNIZZBlWdeZk06U5HYBP81VC3bUHizthBG7xnS-K3G19WKIl1sBoaiv2MqeNf11YemiAqTktZTAP-yq-IEO1XD2ff23jUj1yAPJgSZZ1pYL4zg1oDailxWMahXuslCDMEvVYMK97pmYdKva082w2kMV-RQc9zwLXJmNUUdgAxO72CEvl_rgnlJYfUauXQiDAYKmI1XvoqbCPinc4?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;20/11/2026 - Impronte nella neve nei boschi sopra il paese</description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjL79NXqYgiK2HdqjMxgvfnsliTcisqAwZuky9OSSiFNIZZBlWdeZk06U5HYBP81VC3bUHizthBG7xnS-K3G19WKIl1sBoaiv2MqeNf11YemiAqTktZTAP-yq-IEO1XD2ff23jUj1yAPJgSZZ1pYL4zg1oDailxWMahXuslCDMEvVYMK97pmYdKva082w2kMV-RQc9zwLXJmNUUdgAxO72CEvl_rgnlJYfUauXQiDAYKmI1XvoqbCPinc4?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.1546851,46.4408044,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Ronzone</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFjLHW3L3eAF_3n7XBC9CyYO6QNLP32NtzNkYbhMT-dFgcH3mq83P_umV67Fr3Bx0UBySbBq_4uwcLbW60lLbVunSwZ9yqgmJbOHDlbSfNt5c32ggBFSsaUKauHOho08rqT_F-uQR4czeVuS5H-iYg_B1fLTHMOxaZNVc6f0jVXRToJxEGnEjdMQwUIRyFc7iwhH68SlvrnjVD_XFZwabwTRNw-4sZ9fFe4bLErI5aNo3s2uMV_d2QU_M?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;12/07/2026. Accanto alle case di via Toval rinvenute fatte fresche di orso </description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgFjLHW3L3eAF_3n7XBC9CyYO6QNLP32NtzNkYbhMT-dFgcH3mq83P_umV67Fr3Bx0UBySbBq_4uwcLbW60lLbVunSwZ9yqgmJbOHDlbSfNt5c32ggBFSsaUKauHOho08rqT_F-uQR4czeVuS5H-iYg_B1fLTHMOxaZNVc6f0jVXRToJxEGnEjdMQwUIRyFc7iwhH68SlvrnjVD_XFZwabwTRNw-4sZ9fFe4bLErI5aNo3s2uMV_d2QU_M?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.1543675,46.4205813,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Caldes</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgRME_krtTS1akuiChABuVcDPU-GJZGQkV6lChps3XuTj3vNb3rUsYVDtC5Q0uYz-YpMl1PXNSg_1xcn98Onrc8D8duSQyS-uoBZgbvTJU-vP5ljxzRh5aZrOMB0m2MZkrhDIL5s0Fy76W1_eR2L2BitbcMBpGYj5BOjLFCUkIyHoJrcnGUFK3ZpoxaIRWggp9BQLwCOcnqnDCZWYN3dBt9f1TH-e_lc8WklxR2eY_Thhdg8rxyKkkCfcs?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;25/07/2026. Caldes. Di fronte alle scuole elementari alla base della scalinata della chiesa, alle 7:30 una signora con un cane trova fatte freschissime d'orso.</description>
+        <styleUrl>#icon-1714-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgRME_krtTS1akuiChABuVcDPU-GJZGQkV6lChps3XuTj3vNb3rUsYVDtC5Q0uYz-YpMl1PXNSg_1xcn98Onrc8D8duSQyS-uoBZgbvTJU-vP5ljxzRh5aZrOMB0m2MZkrhDIL5s0Fy76W1_eR2L2BitbcMBpGYj5BOjLFCUkIyHoJrcnGUFK3ZpoxaIRWggp9BQLwCOcnqnDCZWYN3dBt9f1TH-e_lc8WklxR2eY_Thhdg8rxyKkkCfcs?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.9444755,46.3657547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Fototrappolaggio</name>
+      <Placemark>
+        <name>Valgrigna fine aprile</name>
+        <description>Fine aprile, orso fototrappolato dalla polizia provinciale nei boschi della Valgrigna, in comune di Bienno</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            10.3581542,45.9026678,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Sella dell'Oca 25/04/2026</name>
+        <description>25/06/2026 - giovane orso fototrappolato in un punto di pasturazione cinghiali alla Sella dell'Oca comune di Villa Carcina tra la val Trompia e la Franciacorta</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            10.1705871,45.6253863,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vigo di Ton 27/10/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg8wfai9Poc_HkkOYO2ZIG27ZEkFZFvQBrUzPJyrrva8bB0vQcFt7heX3vTFrhxdUX-x0U33ajTzQ7D7q2lDdM1YvAHT-G39vQHsUrUwdohrWshBBH5qjU_0q0QkbRIKUbERvXN34NL-9XaPBdXrq8NVy9lyen78_PH183MR8tyeIBydC5KevC1foSQHoIzvmXBevgC3Invp0AQDh48XwB-6pQNfigWfBMimMYsv876u9R-aSeP8h3d1J0?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Fototrappolaggio notturno nei boschi di Vigo di Ton </description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZg8wfai9Poc_HkkOYO2ZIG27ZEkFZFvQBrUzPJyrrva8bB0vQcFt7heX3vTFrhxdUX-x0U33ajTzQ7D7q2lDdM1YvAHT-G39vQHsUrUwdohrWshBBH5qjU_0q0QkbRIKUbERvXN34NL-9XaPBdXrq8NVy9lyen78_PH183MR8tyeIBydC5KevC1foSQHoIzvmXBevgC3Invp0AQDh48XwB-6pQNfigWfBMimMYsv876u9R-aSeP8h3d1J0?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0927266,46.2607072,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>TuennoPHONE_0020</name>
+        <description>PHONE_0021:00 Fototrappolaggio alla Baita dei Conti alle pendici del Monte Peller</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            10.9752907,46.3286467,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>VezzanoPHONE_0022</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhfXRw3fzp6o3anZn_5YoGixcYt8mBuijlF9TDPObpeoAK5AFcxQ8SHE08Rl_dU8UYoYy07YQW3a6jA4QNx46e12o28VuPQhLLHM5JgdLb9VHXMmKWtWNiS6YA-qMMDZF3UZb1JWWGj-w90rDvQ5_fjeK8NucncbNJ6HAyS_FKVAaf81jmHnS9-D8t8ZWJOrOmp6wWpMxIe6Q0KVFAkQWejFnS42TgfNe5uo3Gtnl_k9hXT9xeNRnAzog0?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;14/09/2026 Grosso orso fototrappolato di notte. </description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhfXRw3fzp6o3anZn_5YoGixcYt8mBuijlF9TDPObpeoAK5AFcxQ8SHE08Rl_dU8UYoYy07YQW3a6jA4QNx46e12o28VuPQhLLHM5JgdLb9VHXMmKWtWNiS6YA-qMMDZF3UZb1JWWGj-w90rDvQ5_fjeK8NucncbNJ6HAyS_FKVAaf81jmHnS9-D8t8ZWJOrOmp6wWpMxIe6Q0KVFAkQWejFnS42TgfNe5uo3Gtnl_k9hXT9xeNRnAzog0?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.9890753,46.0731297,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Pelugo 07/08/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgwkbzBMyAIDE_3SCRwC8bTeUPDUOl9_EkOt9JDmJTkLuWIKV8E0W4pdEH2dwud4Sr3xUGvTb0D2TebESoGj5A_TX2zF8NAAZI9tK34mGxJ-_ov4aS6uqEE1XLb9uFJLk7vwN8y1-yvKUTjw35B1CFu5iHc_1Ob3XwNPmmhoJ3tHqDhnZQnTQH7WG9ycfj-o7P2NRyvi4bUoWAKWEcUbEnBdBSG2oirihJ0HsE6c3Lu-8NdMta3dwOaU80?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;Pelugo PHONE_0023:50 </description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZgwkbzBMyAIDE_3SCRwC8bTeUPDUOl9_EkOt9JDmJTkLuWIKV8E0W4pdEH2dwud4Sr3xUGvTb0D2TebESoGj5A_TX2zF8NAAZI9tK34mGxJ-_ov4aS6uqEE1XLb9uFJLk7vwN8y1-yvKUTjw35B1CFu5iHc_1Ob3XwNPmmhoJ3tHqDhnZQnTQH7WG9ycfj-o7P2NRyvi4bUoWAKWEcUbEnBdBSG2oirihJ0HsE6c3Lu-8NdMta3dwOaU80?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.7179227,46.0900408,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Gradesc 28/06/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj4KgZGwXX0FdG8XebqBsZW81QwHLZYaHF3LPIOGNEDILzeyFhEalEuhQIHFtaOWSMO_FtMvFdKrsxaD2L7Eet_RkugpjFZp6J0h_T0x-Y8K28qua8onyIrgA4xwgSp1wqtdOloeMMFmdK88l3r1cNkD5_jEH0aHfaM_ehKnJf8SHTrn6-CAFvlD2_9DzlHhzrkqOd_yZGNXkGy5ljvqNwnFQboccQ8YxYVFkWPgaPTwPa8WccimGyeiyo?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;fine giugno. orso fototrappolato presso il maggengo di Gradesc, un maggengo in quest'epoca molto frequentato. Comune di Albaredo per San Marco (So)</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZj4KgZGwXX0FdG8XebqBsZW81QwHLZYaHF3LPIOGNEDILzeyFhEalEuhQIHFtaOWSMO_FtMvFdKrsxaD2L7Eet_RkugpjFZp6J0h_T0x-Y8K28qua8onyIrgA4xwgSp1wqtdOloeMMFmdK88l3r1cNkD5_jEH0aHfaM_ehKnJf8SHTrn6-CAFvlD2_9DzlHhzrkqOd_yZGNXkGy5ljvqNwnFQboccQ8YxYVFkWPgaPTwPa8WccimGyeiyo?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            9.6077256,46.1025958,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0011 24/06/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjIjw8nRdDcK5Ie5UYiv9pJvaLtjrSmkz3eWbyemUixLA3MOaCRZMd5F3MpCjuJzqAAAS2pcuXLdo1oxq_ylAfQFTzeCs-exbOcJYnOp4NWTXCwS1SzVXcciQPhvCmdnjiVqrSoTnxbL8rN8SY5NEI0C8hhqO0udWXwr2oowQUeoNUaXo3lTnpu8ZMLZ5QkPy6kSnXhnQYWfIc5wq2ZT89-SV7qXLGvBGoe2k-1XG4kWKJKIG9VC7atn9E?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;PHONE_0024:30 PERSON_0011, comune di Mandello del Lario (Lc). Orso fototrappolato</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjIjw8nRdDcK5Ie5UYiv9pJvaLtjrSmkz3eWbyemUixLA3MOaCRZMd5F3MpCjuJzqAAAS2pcuXLdo1oxq_ylAfQFTzeCs-exbOcJYnOp4NWTXCwS1SzVXcciQPhvCmdnjiVqrSoTnxbL8rN8SY5NEI0C8hhqO0udWXwr2oowQUeoNUaXo3lTnpu8ZMLZ5QkPy6kSnXhnQYWfIc5wq2ZT89-SV7qXLGvBGoe2k-1XG4kWKJKIG9VC7atn9E?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            9.3502389,45.9476387,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0012 21/07/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhAilAeHc-79Qap68YWiFVNSYGuIsY5XsEqxwPlol3GU1oIbQ1cJHnSv4zTVE1Sp_e12RLJU1K1mbo3J61xezAZmjQIH-cptlFMPVkPFJw9C6NmTmPpAmT-9UuyJ_RvUJ-EFgJuD45eGqXqLRk5pbW_Ag4xMReHBIGbA1BVJRiJ9EkrtYV1PO9Ppliy2zJngGiuGOc9oUwXrAq_enLSRiDSnEIBVlhH1TPpiDb3mgkub3vi8kggsXwgxLs?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;21/07/2026 Baita Vigna Soliva Fototrappolato dalla PERSON_0013</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhAilAeHc-79Qap68YWiFVNSYGuIsY5XsEqxwPlol3GU1oIbQ1cJHnSv4zTVE1Sp_e12RLJU1K1mbo3J61xezAZmjQIH-cptlFMPVkPFJw9C6NmTmPpAmT-9UuyJ_RvUJ-EFgJuD45eGqXqLRk5pbW_Ag4xMReHBIGbA1BVJRiJ9EkrtYV1PO9Ppliy2zJngGiuGOc9oUwXrAq_enLSRiDSnEIBVlhH1TPpiDb3mgkub3vi8kggsXwgxLs?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            9.9914771,45.993787,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Vezzano</name>
+        <description>20/07/2026. Fototrappolaggio orsa con cuccioli</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            10.9875887,46.0754364,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Iron</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhSQACbdStaH-n8P9qQo-TzwFjY8eXO7LNeKJUso0CIBktzd2psVc81e5SUUMcoOLTtuPu63tWHOiu2wBtnlJWNTJu-2cfeydwGj6Gu32V_Fo2jd8wKn4JTj2b9aqHN7ZLzK_o6c6huZqy7DWrp3XoXbPs4q1tztA4FzQPSkirb1C3d5y-k2Nf9ezaKMX2miKxWJGIxUmeI4OadX85ggukQLqV7cpl9LSIh9vXjv9Cy4OjI0XbE-zOXOsE?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;19/04/2026. Ore 23 Località Bagiron, presso il borgo di Iron.</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZhSQACbdStaH-n8P9qQo-TzwFjY8eXO7LNeKJUso0CIBktzd2psVc81e5SUUMcoOLTtuPu63tWHOiu2wBtnlJWNTJu-2cfeydwGj6Gu32V_Fo2jd8wKn4JTj2b9aqHN7ZLzK_o6c6huZqy7DWrp3XoXbPs4q1tztA4FzQPSkirb1C3d5y-k2Nf9ezaKMX2miKxWJGIxUmeI4OadX85ggukQLqV7cpl9LSIh9vXjv9Cy4OjI0XbE-zOXOsE?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.8106923,46.0633451,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Zona Fontana Fila</name>
+        <description>&lt;a href="https://www.youtube.com/watch?v=WaPOArGuZe0"&gt;&lt;img src="https://img.youtube.com/vi/WaPOArGuZe0/hqdefault.jpg" height="200" width="auto" /&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;a href="https://www.youtube.com/embed/WaPOArGuZe0"&gt;https://www.youtube.com/embed/WaPOArGuZe0&lt;/a&gt;&lt;br&gt;&lt;br&gt;18/07/2026. Ore 19:47. Orso si serve in un frutteto in loc. Fontana Filia, fraz. Cadine, Comune di Trento</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://www.youtube.com/embed/WaPOArGuZe0</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            11.0681884,46.0988343,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Poschiavo 29/04/2026</name>
+        <description>29/04/2026 - Orso fototrappolato nei boschi tra PERSON_0014 e Miralago. Comune di Poschiavo (PERSON_0015)</description>
+        <styleUrl>#icon-1727-1A237E</styleUrl>
+        <Point>
+          <coordinates>
+            10.0839491,46.2785854,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Casi controversi</name>
+      <Placemark>
+        <name>Ceresé</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjJHQsm5jI5q99ioG6l-gp7HGbeTF7BCYxk262kZSzt8I2RuLTMvXM4KD_wXwA696ioFBot3miXxiMlBoUPn9_3_zHbQouCWKQZxZU0u-dULbmPyROUkX1Q7UlgK4uu3k9so3CaVX2VAwX9fX1vD80HIrWesBjVV9Uf5ugtN6Ot9Tf68fAGQKJrlTjyt5unfiYD4xbjNJaInoSQeh-Lkf2msPe2tB66UqAMHvxCuLPFB-K4tmk989Jolpw?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;19/08/2026 Tarda sera. Apparizione presunta nell'abitato della fraz. Ceresé di Val di Rabbi. La foto è stata indicata come "scherzo di ragazzi" dal sindaco. Per gli strumenti di IA è autentica ma probabilmente non è stata scattata a Ceresè. La rimuoveremo quando il sindaco svelerà la "fonte", ovvero smetterà di coprire gli autori di uno scherzo tutt'altro che innocente, sia per la qualità del supposto falso, sia per l'allarme e le polemiche indotte. A prova di una campagna di disinformazione in atto altre foto da IA (però palesemente taroccate) son circolate negli stessi giorni. </description>
+        <styleUrl>#icon-1594-424242</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZjJHQsm5jI5q99ioG6l-gp7HGbeTF7BCYxk262kZSzt8I2RuLTMvXM4KD_wXwA696ioFBot3miXxiMlBoUPn9_3_zHbQouCWKQZxZU0u-dULbmPyROUkX1Q7UlgK4uu3k9so3CaVX2VAwX9fX1vD80HIrWesBjVV9Uf5ugtN6Ot9Tf68fAGQKJrlTjyt5unfiYD4xbjNJaInoSQeh-Lkf2msPe2tB66UqAMHvxCuLPFB-K4tmk989Jolpw?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            10.8521735,46.4010261,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Folder>
+      <name>Distruzione arnie</name>
+      <Placemark>
+        <name>Val Basso (07/07/2026)</name>
+        <description>L'orso nella notte distrugge diverse arnie in loc. Val Basso di Santa Maria Maggiore (Vb)</description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            8.472854,46.1074547,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>PERSON_0016 08/07/2026</name>
+        <description>&lt;img src="https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiKW_ovYStZGJJGGzNf5rKtMUlVFcruEJnG33w_z2q4bvcRBnRYukkVOo7A2UxU_hJFtnuqYFfS2XVNILNqRwmzp29OyQspLT12YYYP5TjXDJBZ08wmlxAFM3mPBuMwzXC3CrpCpi2jAbwPTghMNVoUi599P72InPNPV5JNlA1wMQwvgcxoXg2kHhmsx7PJpYQG0qDpZxqFDUQ_tT7g69XVRDe2mZI244xvL5EQWYS003xQRvvMeGB6ZJU?fife=s16383" height="200" width="auto" /&gt;&lt;br&gt;&lt;br&gt;08/07/2026 - Incursione notturna di M29 a danno di arnie all'PERSON_0016</description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <ExtendedData>
+          <Data name="gx_media_links">
+            <value>https://mymaps.usercontent.google.com/hostedimage/m/*/3ABkJAZiKW_ovYStZGJJGGzNf5rKtMUlVFcruEJnG33w_z2q4bvcRBnRYukkVOo7A2UxU_hJFtnuqYFfS2XVNILNqRwmzp29OyQspLT12YYYP5TjXDJBZ08wmlxAFM3mPBuMwzXC3CrpCpi2jAbwPTghMNVoUi599P72InPNPV5JNlA1wMQwvgcxoXg2kHhmsx7PJpYQG0qDpZxqFDUQ_tT7g69XVRDe2mZI244xvL5EQWYS003xQRvvMeGB6ZJU?fife=s16383</value>
+          </Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>
+            8.5158452,46.0989567,0
+          </coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Malga Lincino</name>
+        <description>12/07/2026. Notte. Devastazione di decine di famiglie di api</description>
+        <styleUrl>#icon-1899-DB4436</styleUrl>
+        <Point>
+          <coordinates>
+            10.4867687,46.0842619,0
+          </coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>
