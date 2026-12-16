@@ -1,0 +1,56 @@
+[
+  {
+    "kind": "added",
+    "id": "obs_eb3821da2910e7be",
+    "previous_id": null,
+    "detail": null
+  },
+  {
+    "kind": "added",
+    "id": "obs_b13f02c26713def9",
+    "previous_id": null,
+    "detail": null
+  },
+  {
+    "kind": "added",
+    "id": "obs_655eb016c14750b6",
+    "previous_id": null,
+    "detail": null
+  },
+  {
+    "kind": "added",
+    "id": "obs_1c4687ccc58d80c1",
+    "previous_id": null,
+    "detail": null
+  },
+  {
+    "kind": "added",
+    "id": "obs_09c5bc0ab3648e7a",
+    "previous_id": null,
+    "detail": null
+  },
+  {
+    "kind": "candidate_removed",
+    "id": "obs_3f655fcb612182e8",
+    "previous_id": null,
+    "detail": "missing for 1 consecutive run(s)"
+  },
+  {
+    "kind": "candidate_removed",
+    "id": "obs_59fbe41b0c0c091a",
+    "previous_id": null,
+    "detail": "missing for 1 consecutive run(s)"
+  },
+  {
+    "kind": "candidate_removed",
+    "id": "obs_80e6035128ea64b8",
+    "previous_id": null,
+    "detail": "missing for 1 consecutive run(s)"
+  },
+  {
+    "kind": "candidate_removed",
+    "id": "obs_dc60196778e1c8b3",
+    "previous_id": null,
+    "detail": "missing for 1 consecutive run(s)"
+  }
+]
